@@ -12,7 +12,7 @@ Step 2: Create the Proxy Server
 `mkdir ~/cors-proxy`  
 `cd ~/cors-proxy`  
 `npm init -y`  
-`npm install express node-fetch cors`  
+`npm install express node-fetch@2 cors`  
   
 Create the proxy file:  
 `nano index.js`  
