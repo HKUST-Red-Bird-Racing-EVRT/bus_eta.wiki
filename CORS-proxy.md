@@ -18,7 +18,8 @@ Create the proxy file:
 `nano index.js`  
   
 Paste this code:  
-```const express = require('express');
+```javascript
+const express = require('express');
 const fetch = require('node-fetch');
 const cors = require('cors');
 
@@ -46,7 +47,8 @@ app.get('/proxy', async (req, res) => {
 
 app.listen(PORT, () => {
     console.log(`CORS proxy running at http://localhost:${PORT}`);
-});```
+});
+```
   
 Step 3: run the proxy  
 `node index.js`  
