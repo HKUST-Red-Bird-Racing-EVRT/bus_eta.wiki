@@ -7,5 +7,5 @@ V2.1 features 2 coloured ETAs with only minutes.
 V2.2 migrated the system to use a CORS proxy to further improve performance.
 
 V2.0 deployed on 2025-04-07.  
-V2.1 deployed on 2025-04-14.
+V2.1 deployed on 2025-04-14.  
 V2.2 deployed on 2025-04-23.
