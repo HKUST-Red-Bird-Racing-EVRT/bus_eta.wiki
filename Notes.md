@@ -12,6 +12,8 @@ The font used is [Open Sans](<https://fonts.googleapis.com/css?family=Open Sans>
 
 Layout is updated every minute. The cycling is done every 4 seconds (`const displayTime`). ETA is fetched every 10 seconds (doesn't mean data changes every 10 seconds, depends on ETA server).
 
-To optimize for GMB usability, ETA less than 10/13 minutes is omitted. The second/third ETA would be used instead. This helps to make 11/M actually usable, if you trust GMB ETA.
+ETA less than 10/13 minutes is omitted. The second/third ETA would be used instead. If there are not enough ETAs to fill the table, they are left blank (`--`).  
+
+To make the top bar fit, you probably need to hide your scrollbar. Check your browser for details. On Chromium, go to chrome://flags -> Smooth Scrolling to Disabled, then fullscreen the page.
 
 Using Firefox breaks the font rendering and the page looks horrible.
