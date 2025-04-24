@@ -18,4 +18,5 @@ Remember to "wave" at the driver for them to stop!
 ### Formula
 
 The ETA colours are calculated with the below formula. To ensure readability, actual yellow (255,255,0) is avoided.
-![RGB Functions](https://github.com/user-attachments/assets/408f250a-ce8e-4099-9728-e7842fdc4804)
+
+![RGB Functions](https://github.com/user-attachments/assets/a4d7cc78-1952-4134-9fa0-4602d65e190a)
