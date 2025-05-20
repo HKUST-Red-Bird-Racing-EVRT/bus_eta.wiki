@@ -3,7 +3,7 @@ Room is left for using slots for non-ETA objects like images and animations, as 
 
 The clock is synced automatically every hour from [timeapi.io](https://www.timeapi.io/api/timezone/zone?timeZone=Asia%2FHong_Kong).  
 The clock is the central time-keeping component used to calculate delta from any given ETA timestamp.  
-If the page is paused, the clock is paused as well. Refresh the page to get updated ETAs.  
+For v2.2 and below, if the page is paused, the clock is paused as well. Refresh the page to get updated ETAs.  
 Use the commented-out line in `update.js` to adjust for ping and ensure correct time.
 
 For performance, v2.2 has migrated to a CORS proxy solution. To use this in a python3 http server, use v2.1 or below.  
@@ -14,6 +14,6 @@ Layout is updated every minute. The cycling is done every 4 seconds (`const disp
 
 ETA less than 10/13 minutes is omitted. The second/third ETA would be used instead. If there are not enough ETAs to fill the table, they are left blank (`--`).  
 
-To make the top bar fit, you probably need to hide your scrollbar. Check your browser for details. On Chromium, go to chrome://flags -> Smooth Scrolling to Disabled, then fullscreen the page.
+In v2.2 and below, for the top bar to fit, you probably need to hide your scrollbar. Check your browser for details. On Chromium, go to chrome://flags -> Smooth Scrolling to Disabled, then fullscreen the page.
 
 Using Firefox breaks the font rendering and the page looks horrible.
