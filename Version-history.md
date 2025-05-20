@@ -1,11 +1,13 @@
 ## Versions
 V1 made by marco lk network and Nicholas(@Nexolas520) did some shit to it
 
-V2 is a from-the-ground-up rewrite of the JavaScript component used to update the ETA and clock by Carson(@Planeson), aimed to increase functionality and efficiency.  
+V2 is a from-the-ground-up rewrite of the JavaScript component used to update the ETA and clock by [@Planeson](https://github.com/Planeson), aimed to increase functionality and efficiency.  
 V2.0 features a single ETA with seconds;  
-V2.1 features 2 coloured ETAs with only minutes.
-V2.2 migrated the system to use a CORS proxy to further improve performance.
+V2.1 features 2 coloured ETAs with only minutes.  
+V2.2 migrated the system to use a CORS proxy to further improve performance.  
+V2.3 futher improved performanced and stability by using the CORS proxy to additionally sync the system clock.
 
 V2.0 deployed on 2025-04-07.  
 V2.1 deployed on 2025-04-14.  
-V2.2 deployed on 2025-04-23.
+V2.2 deployed on 2025-04-23.  
+V2.3 deployed on 2025-05-14.
