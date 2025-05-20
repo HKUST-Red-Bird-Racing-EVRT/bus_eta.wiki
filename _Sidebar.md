@@ -1,5 +1,6 @@
 * [Installation](https://github.com/RedBirdRacing/bus_eta/wiki/Installation)
   * [CORS Proxy](https://github.com/RedBirdRacing/bus_eta/wiki/CORS-proxy)
+  * [Proxy + Sync Time](https://github.com/RedBirdRacing/bus_eta/wiki/Proxy-and-sync-time)
 * [Usage](https://github.com/RedBirdRacing/bus_eta/wiki/Usage)
   * [ETA Colouring](https://github.com/RedBirdRacing/bus_eta/wiki/ETA-Colouring)
 * [Version History](https://github.com/RedBirdRacing/bus_eta/wiki/Version-History)
