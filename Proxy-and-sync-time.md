@@ -69,21 +69,7 @@ app.listen(PORT, () => {
 });
 ```
   
-Step 3: change the update.js file.  
-```javascript
-async function syncTime() {
-    try {
-        const response = await fetch('http://localhost:3000/sync-time');
-        const data = await response.json();
-        console.log(data.message);
-    } catch (error) {
-        console.error('Failed to sync time:', error);
-    }
-}
-
-// Call the function to sync time
-syncTime();
-```
+Step 3: ensure you have v2.3 or above installed.
 
 Step 4: run the proxy  
 `node index.js`  
