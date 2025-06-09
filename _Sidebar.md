@@ -1,5 +1,6 @@
 * [Installation](https://github.com/RedBirdRacing/bus_eta/wiki/Installation)
   * [Proxy \[Linux-Debian\]](https://github.com/RedBirdRacing/bus_eta/wiki/Proxy-%5BLinux%E2%80%90Debian%5D)
+  * [Proxy \[Windows\]](https://github.com/RedBirdRacing/bus_eta/wiki/Proxy-%5BWindows%5D)
 * [Usage](https://github.com/RedBirdRacing/bus_eta/wiki/Usage)
   * [ETA Colouring](https://github.com/RedBirdRacing/bus_eta/wiki/ETA-Colouring)
 * [Version History](https://github.com/RedBirdRacing/bus_eta/wiki/Version-History)
