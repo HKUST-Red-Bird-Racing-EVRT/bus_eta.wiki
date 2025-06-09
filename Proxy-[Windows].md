@@ -63,17 +63,25 @@ app.get('/proxy', async (req, res) => {
 
 // Time sync route (Windows)
 app.get('/sync-time', (req, res) => {
-    exec('w32tm /resync', (error, stdout, stderr) => {
-        if (error) {
-            console.error(`Error syncing time: ${error.message}`);
-            return res.status(500).json({ error: 'Failed to sync time.', detail: error.message });
+    // First, ensure the Windows Time service is running
+    exec('net start w32time', (startError, startStdout, startStderr) => {
+        if (startError) {
+            console.error(`Error starting w32time: ${startError.message}`);
+            return res.status(500).json({ error: 'Failed to start w32time.', detail: startError.message });
         }
-        if (stderr) {
-            console.error(`stderr: ${stderr}`);
-            return res.status(500).json({ error: 'Failed to sync time.', detail: stderr });
-        }
-        console.log(`Time synced successfully: ${stdout}`);
-        res.json({ message: 'Time synced successfully.', output: stdout });
+        // Now, try to resync the time
+        exec('w32tm /resync', (error, stdout, stderr) => {
+            if (error) {
+                console.error(`Error syncing time: ${error.message}`);
+                return res.status(500).json({ error: 'Failed to sync time.', detail: error.message });
+            }
+            if (stderr) {
+                console.error(`stderr: ${stderr}`);
+                return res.status(500).json({ error: 'Failed to sync time.', detail: stderr });
+            }
+            console.log(`Time synced successfully: ${stdout}`);
+            res.json({ message: 'Time synced successfully.', output: stdout });
+        });
     });
 });
 
