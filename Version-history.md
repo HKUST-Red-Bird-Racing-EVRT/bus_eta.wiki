@@ -1,5 +1,5 @@
 ## Versions
-V1 made by marco lk network and Nicholas(@Nexolas520) did some shit to it
+V1 was made by marco lk network and Nicholas(@Nexolas520) did some shit to it
 
 V2 is a from-the-ground-up rewrite of the JavaScript component used to update the ETA and clock by [@Planeson](https://github.com/Planeson), aimed to increase functionality and efficiency.  
 V2.0 features a single ETA with seconds;  
